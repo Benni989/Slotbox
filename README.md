@@ -62,7 +62,7 @@ Eröffne dafür ein Issue im Repository.
 
 ## Mitwirkende
 
-- **[Dein Name]**: Idee, Entwicklung und Tests
+- **Benni_main**: Idee, Entwicklung und Tests
 - **Claude** (Anthropic): KI-Unterstützung bei Konzept, Code und Dokumentation
 
 ---
